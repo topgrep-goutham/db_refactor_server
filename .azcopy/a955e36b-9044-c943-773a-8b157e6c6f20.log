@@ -1,0 +1,74 @@
+2026/02/04 05:53:19 AzcopyVersion  10.30.0~preview.1
+2026/02/04 05:53:19 OS-Environment  linux
+2026/02/04 05:53:19 OS-Architecture  amd64
+2026/02/04 05:53:19 Log times are in UTC. Local time is 4 Feb 2026 05:53:19
+2026/02/04 05:53:19 ISO 8601 START TIME: to copy files that changed before or after this job started, use the parameter --include-before=2026-02-04T05:53:14Z or --include-after=2026-02-04T05:53:14Z
+2026/02/04 05:53:19 Any empty folders will not be processed, because source and/or destination doesn't have full folder support
+2026/02/04 05:53:19 Job-Command sync /home/aivagam_user/server https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server?se=2026-02-04t06%3A03%3A13z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04t05%3A52%3A13z&sv=2025-05-05 --delete-destination=true --exclude-path node_modules 
+2026/02/04 05:53:19 Number of CPUs: 1
+2026/02/04 05:53:19 Max file buffer RAM 0.500 GB
+2026/02/04 05:53:19 Max concurrent network operations: 32 (Based on number of CPUs. Set AZCOPY_CONCURRENCY_VALUE environment variable to override)
+2026/02/04 05:53:19 Check CPU usage when dynamically tuning concurrency: true (Based on hard-coded default. Set AZCOPY_TUNE_TO_CPU environment variable to true or false override)
+2026/02/04 05:53:19 Max concurrent transfer initiation routines: 64 (Based on hard-coded default. Set AZCOPY_CONCURRENT_FILES environment variable to override)
+2026/02/04 05:53:19 Max enumeration routines: 16 (Based on hard-coded default. Set AZCOPY_CONCURRENT_SCAN environment variable to override)
+2026/02/04 05:53:19 Parallelize getting file properties (file.Stat): false (Based on AZCOPY_PARALLEL_STAT_FILES environment variable)
+2026/02/04 05:53:19 Max open files when downloading: 1048152 (auto-computed)
+2026/02/04 05:53:19 Final job part has been created
+2026/02/04 05:53:19 Final job part has been scheduled
+2026/02/04 05:53:19 INFO: [P#0-T#0] Starting transfer: Source "/home/aivagam_user/server/data/insightboard.db" Destination "https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db". Specified chunk size 8388608
+2026/02/04 05:53:19 INFO: [P#0-T#1] Starting transfer: Source "/home/aivagam_user/server/data/insightboard.db-journal" Destination "https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db-journal". Specified chunk size 8388608
+2026/02/04 05:53:19 ==> REQUEST/RESPONSE (Try=1/11.75433ms, OpTime=23.058381ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db-journal?se=2026-02-04T06%3A03%3A13Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A52%3A13Z&sv=2025-05-05
+   X-Ms-Request-Id: [973cd1b4-101e-0048-719a-958748000000]
+
+2026/02/04 05:53:19 ERR: [P#0-T#1] Source Modified during transfer. Enumeration 2026-02-04 05:53:19.138198439 +0000 UTC, current 2026-02-04 05:53:19.521194985 +0000 UTC
+2026/02/04 05:53:19 ERR: [P#0-T#1] UPLOADFAILED: /home/aivagam_user/server/data/insightboard.db-journal : 000 : source modified during transfer. When epilogueWithCleanupSendToRemote. X-Ms-Request-Id: 
+
+   Dst: https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db-journal
+2026/02/04 05:53:19 ==> REQUEST/RESPONSE (Try=1/6.257586ms, OpTime=6.284295ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db-journal?blocklisttype=all&comp=blocklist&se=2026-02-04T06%3A03%3A13Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A52%3A13Z&sv=2025-05-05
+   X-Ms-Request-Id: [973cd1cb-101e-0048-809a-958748000000]
+
+2026/02/04 05:53:19 ==> REQUEST/RESPONSE (Try=1/34.398342ms, OpTime=51.976783ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db?se=2026-02-04T06%3A03%3A13Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A52%3A13Z&sv=2025-05-05
+   X-Ms-Request-Id: [bedf4463-f01e-0032-709a-959a08000000]
+
+2026/02/04 05:53:19 ERR: [P#0-T#0] Source Modified during transfer. Enumeration 2026-02-04 05:53:19.115198647 +0000 UTC, current 2026-02-04 05:53:19.529194912 +0000 UTC
+2026/02/04 05:53:19 ERR: [P#0-T#0] UPLOADFAILED: /home/aivagam_user/server/data/insightboard.db : 000 : source modified during transfer. When epilogueWithCleanupSendToRemote. X-Ms-Request-Id: 
+
+   Dst: https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db
+2026/02/04 05:53:19 ==> REQUEST/RESPONSE (Try=1/9.353824ms, OpTime=9.378559ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db?blocklisttype=all&comp=blocklist&se=2026-02-04T06%3A03%3A13Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A52%3A13Z&sv=2025-05-05
+   X-Ms-Request-Id: [bedf449b-f01e-0032-0d9a-959a08000000]
+
+2026/02/04 05:53:19 JobID=a955e36b-9044-c943-773a-8b157e6c6f20, Part#=0, TransfersDone=2 of 2
+2026/02/04 05:53:19 all parts of entire Job a955e36b-9044-c943-773a-8b157e6c6f20 successfully completed, cancelled or paused
+2026/02/04 05:53:19 is part of Job which 1 total number of parts done 
+2026/02/04 05:53:21 PERF: primary performance constraint is Unknown. States: X:  0, O:  0, M:  0, L:  0, R:  0, D:  0, W:  0, F:  0, B:  0, E:  0, T:  0, GRs: 32
+2026/02/04 05:53:21 0.0 %, 0 Done, 2 Failed, 0 Pending, 2 Total, 2-sec Throughput (Mb/s): 5.3945
+2026/02/04 05:53:21 
+
+Diagnostic stats:
+IOPS: 0
+End-to-end ms per request: 37
+Network Errors: 0.00%
+Server Busy: 0.00%
+
+Job a955e36b-9044-c943-773a-8b157e6c6f20 Summary
+Files Scanned at Source: 12040
+Files Scanned at Destination: 43
+Elapsed Time (Minutes): 0.0339
+Number of Copy Transfers for Files: 2
+Number of Copy Transfers for Folder Properties: 0 
+Total Number of Copy Transfers: 2
+Number of Copy Transfers Completed: 0
+Number of Copy Transfers Failed: 2
+Number of Deletions at Destination: 0
+Number of Symbolic Links Skipped: 0
+Number of Special Files Skipped: 0
+Number of Hardlinks Converted: 0
+Total Number of Bytes Transferred: 0
+Total Number of Bytes Enumerated: 1372696
+Final Job Status: Failed
+
+2026/02/04 05:53:21 Closing Log

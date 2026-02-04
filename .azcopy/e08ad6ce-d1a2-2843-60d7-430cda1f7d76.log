@@ -1,0 +1,45 @@
+2026/02/04 06:10:44 AzcopyVersion  10.30.0~preview.1
+2026/02/04 06:10:44 OS-Environment  linux
+2026/02/04 06:10:44 OS-Architecture  amd64
+2026/02/04 06:10:44 Log times are in UTC. Local time is 4 Feb 2026 06:10:44
+2026/02/04 06:10:44 ISO 8601 START TIME: to copy files that changed before or after this job started, use the parameter --include-before=2026-02-04T06:10:39Z or --include-after=2026-02-04T06:10:39Z
+2026/02/04 06:10:44 Any empty folders will not be processed, because source and/or destination doesn't have full folder support
+2026/02/04 06:10:44 Job-Command sync /home/aivagam_user/client https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/client?se=2026-02-04t06%3A20%3A41z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04t06%3A09%3A41z&sv=2025-05-05 --delete-destination=true --exclude-path node_modules 
+2026/02/04 06:10:44 Number of CPUs: 1
+2026/02/04 06:10:44 Max file buffer RAM 0.500 GB
+2026/02/04 06:10:44 Max concurrent network operations: 32 (Based on number of CPUs. Set AZCOPY_CONCURRENCY_VALUE environment variable to override)
+2026/02/04 06:10:44 Check CPU usage when dynamically tuning concurrency: true (Based on hard-coded default. Set AZCOPY_TUNE_TO_CPU environment variable to true or false override)
+2026/02/04 06:10:44 Max concurrent transfer initiation routines: 64 (Based on hard-coded default. Set AZCOPY_CONCURRENT_FILES environment variable to override)
+2026/02/04 06:10:44 Max enumeration routines: 16 (Based on hard-coded default. Set AZCOPY_CONCURRENT_SCAN environment variable to override)
+2026/02/04 06:10:44 Parallelize getting file properties (file.Stat): false (Based on AZCOPY_PARALLEL_STAT_FILES environment variable)
+2026/02/04 06:10:44 Max open files when downloading: 1048152 (auto-computed)
+2026/02/04 06:10:44 No transfers were scheduled.
+2026/02/04 06:10:44 Final job part has been created
+2026/02/04 06:10:46 PERF: primary performance constraint is Unknown. States: X:  0, O:  0, M:  0, L:  0, R:  0, D:  0, W:  0, F:  0, B:  0, E:  0, T:  0, GRs: 32
+2026/02/04 06:10:46 100.0 %, 0 Done, 0 Failed, 0 Pending, 0 Total, 2-sec Throughput (Mb/s): 0
+2026/02/04 06:10:46 
+
+Diagnostic stats:
+IOPS: 0
+End-to-end ms per request: 0
+Network Errors: 0.00%
+Server Busy: 0.00%
+
+Job e08ad6ce-d1a2-2843-60d7-430cda1f7d76 Summary
+Files Scanned at Source: 2254
+Files Scanned at Destination: 26
+Elapsed Time (Minutes): 0.0335
+Number of Copy Transfers for Files: 0
+Number of Copy Transfers for Folder Properties: 0 
+Total Number of Copy Transfers: 0
+Number of Copy Transfers Completed: 0
+Number of Copy Transfers Failed: 0
+Number of Deletions at Destination: 0
+Number of Symbolic Links Skipped: 0
+Number of Special Files Skipped: 0
+Number of Hardlinks Converted: 0
+Total Number of Bytes Transferred: 0
+Total Number of Bytes Enumerated: 0
+Final Job Status: Completed
+
+2026/02/04 06:10:46 Closing Log

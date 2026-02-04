@@ -1,0 +1,68 @@
+2026/02/04 06:06:04 AzcopyVersion  10.30.0~preview.1
+2026/02/04 06:06:04 OS-Environment  linux
+2026/02/04 06:06:04 OS-Architecture  amd64
+2026/02/04 06:06:04 Log times are in UTC. Local time is 4 Feb 2026 06:06:04
+2026/02/04 06:06:04 ISO 8601 START TIME: to copy files that changed before or after this job started, use the parameter --include-before=2026-02-04T06:05:59Z or --include-after=2026-02-04T06:05:59Z
+2026/02/04 06:06:04 Any empty folders will not be processed, because source and/or destination doesn't have full folder support
+2026/02/04 06:06:04 Job-Command sync /home/aivagam_user/server https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server?se=2026-02-04t06%3A15%3A58z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04t06%3A04%3A58z&sv=2025-05-05 --delete-destination=true --exclude-path node_modules 
+2026/02/04 06:06:04 Number of CPUs: 1
+2026/02/04 06:06:04 Max file buffer RAM 0.500 GB
+2026/02/04 06:06:04 Max concurrent network operations: 32 (Based on number of CPUs. Set AZCOPY_CONCURRENCY_VALUE environment variable to override)
+2026/02/04 06:06:04 Check CPU usage when dynamically tuning concurrency: true (Based on hard-coded default. Set AZCOPY_TUNE_TO_CPU environment variable to true or false override)
+2026/02/04 06:06:04 Max concurrent transfer initiation routines: 64 (Based on hard-coded default. Set AZCOPY_CONCURRENT_FILES environment variable to override)
+2026/02/04 06:06:04 Max enumeration routines: 16 (Based on hard-coded default. Set AZCOPY_CONCURRENT_SCAN environment variable to override)
+2026/02/04 06:06:04 Parallelize getting file properties (file.Stat): false (Based on AZCOPY_PARALLEL_STAT_FILES environment variable)
+2026/02/04 06:06:04 Max open files when downloading: 1048152 (auto-computed)
+2026/02/04 06:06:04 Final job part has been created
+2026/02/04 06:06:04 Final job part has been scheduled
+2026/02/04 06:06:04 INFO: [P#0-T#1] Starting transfer: Source "/home/aivagam_user/server/src/services/logs.service.js" Destination "https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/src/services/logs.service.js". Specified chunk size 8388608
+2026/02/04 06:06:04 INFO: [P#0-T#0] Starting transfer: Source "/home/aivagam_user/server/data/insightboard.db" Destination "https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db". Specified chunk size 8388608
+2026/02/04 06:06:04 ==> REQUEST/RESPONSE (Try=1/10.89261ms, OpTime=25.39139ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fsrc%2Fservices%2Flogs.service.js?se=2026-02-04T06%3A15%3A58Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A04%3A58Z&sv=2025-05-05
+   X-Ms-Request-Id: [b6e0342f-701e-004e-3f9c-95b4f7000000]
+
+2026/02/04 06:06:04 ==> REQUEST/RESPONSE (Try=1/4.81856ms, OpTime=4.841262ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fsrc%2Fservices%2Flogs.service.js?se=2026-02-04T06%3A15%3A58Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A04%3A58Z&sv=2025-05-05
+   X-Ms-Request-Id: [b6e0343d-701e-004e-4a9c-95b4f7000000]
+
+2026/02/04 06:06:04 INFO: [P#0-T#1] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/src/services/logs.service.js
+2026/02/04 06:06:04 ==> REQUEST/RESPONSE (Try=1/121.556647ms, OpTime=142.584795ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db?se=2026-02-04T06%3A15%3A58Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A04%3A58Z&sv=2025-05-05
+   X-Ms-Request-Id: [0e6150e0-101e-0058-4f9c-954220000000]
+
+2026/02/04 06:06:04 ==> REQUEST/RESPONSE (Try=1/5.410924ms, OpTime=5.442202ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db?se=2026-02-04T06%3A15%3A58Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A04%3A58Z&sv=2025-05-05
+   X-Ms-Request-Id: [0e615132-101e-0058-189c-954220000000]
+
+2026/02/04 06:06:04 INFO: [P#0-T#0] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db
+2026/02/04 06:06:04 JobID=ec4f8309-5575-2146-429f-7586aa84e0bf, Part#=0, TransfersDone=2 of 2
+2026/02/04 06:06:04 all parts of entire Job ec4f8309-5575-2146-429f-7586aa84e0bf successfully completed, cancelled or paused
+2026/02/04 06:06:04 is part of Job which 1 total number of parts done 
+2026/02/04 06:06:06 PERF: primary performance constraint is Unknown. States: X:  0, O:  0, M:  0, L:  0, R:  0, D:  0, W:  0, F:  0, B:  0, E:  0, T:  0, GRs: 32
+2026/02/04 06:06:06 100.0 %, 2 Done, 0 Failed, 0 Pending, 2 Total, 2-sec Throughput (Mb/s): 5.4005
+2026/02/04 06:06:06 
+
+Diagnostic stats:
+IOPS: 1
+End-to-end ms per request: 44
+Network Errors: 0.00%
+Server Busy: 0.00%
+
+Job ec4f8309-5575-2146-429f-7586aa84e0bf Summary
+Files Scanned at Source: 12039
+Files Scanned at Destination: 42
+Elapsed Time (Minutes): 0.0336
+Number of Copy Transfers for Files: 2
+Number of Copy Transfers for Folder Properties: 0 
+Total Number of Copy Transfers: 2
+Number of Copy Transfers Completed: 2
+Number of Copy Transfers Failed: 0
+Number of Deletions at Destination: 0
+Number of Symbolic Links Skipped: 0
+Number of Special Files Skipped: 0
+Number of Hardlinks Converted: 0
+Total Number of Bytes Transferred: 1361487
+Total Number of Bytes Enumerated: 1361487
+Final Job Status: Completed
+
+2026/02/04 06:06:06 Closing Log

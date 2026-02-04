@@ -1,0 +1,21 @@
+2026/02/04 05:06:40 AzcopyVersion  10.30.0~preview.1
+2026/02/04 05:06:40 OS-Environment  linux
+2026/02/04 05:06:40 OS-Architecture  amd64
+2026/02/04 05:06:40 Log times are in UTC. Local time is 4 Feb 2026 05:06:40
+2026/02/04 05:06:41 ==> REQUEST/RESPONSE (Try=1/15.155379ms, OpTime=144.376665ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/client?se=2026-02-04T05%3A16%3A37Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A05%3A37Z&sv=2025-05-05
+   X-Ms-Request-Id: [d7e438d6-f01e-000d-4894-9552ab000000]
+
+2026/02/04 05:06:41 ==> REQUEST/RESPONSE (Try=1/4.721207ms, OpTime=4.769927ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c?comp=list&maxresults=1&prefix=client%2F&restype=container&se=2026-02-04T05%3A16%3A37Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A05%3A37Z&sv=2025-05-05
+   X-Ms-Request-Id: [d7e438ed-f01e-000d-5d94-9552ab000000]
+
+2026/02/04 05:06:41 ==> REQUEST/RESPONSE (Try=1/4.996061ms, OpTime=5.068677ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/client?se=2026-02-04T05%3A16%3A37Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A05%3A37Z&sv=2025-05-05
+   X-Ms-Request-Id: [d7e438fb-f01e-000d-6b94-9552ab000000]
+
+2026/02/04 05:06:41 ==> REQUEST/RESPONSE (Try=1/5.568176ms, OpTime=5.651772ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c?comp=list&delimiter=%2F&include=metadata&prefix=client%2F&restype=container&se=2026-02-04T05%3A16%3A37Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T05%3A05%3A37Z&sv=2025-05-05
+   X-Ms-Request-Id: [d7e4390c-f01e-000d-7a94-9552ab000000]
+
+2026/02/04 05:06:43 Closing Log

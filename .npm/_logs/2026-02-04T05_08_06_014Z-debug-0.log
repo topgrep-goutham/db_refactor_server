@@ -1,0 +1,13 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/aivagam_user/client/.npmrc
+5 silly config load:file:/home/aivagam_user/.npmrc
+6 silly config load:file:/app/container-client/etc/npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev" "--prefix" "../client"
+9 verbose logfile logs-max:10 dir:/home/aivagam_user/.npm/_logs/2026-02-04T05_08_06_014Z-
+10 verbose logfile /home/aivagam_user/.npm/_logs/2026-02-04T05_08_06_014Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files

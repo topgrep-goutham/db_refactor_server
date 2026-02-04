@@ -1,0 +1,72 @@
+2026/02/04 06:02:14 AzcopyVersion  10.30.0~preview.1
+2026/02/04 06:02:14 OS-Environment  linux
+2026/02/04 06:02:14 OS-Architecture  amd64
+2026/02/04 06:02:14 Log times are in UTC. Local time is 4 Feb 2026 06:02:14
+2026/02/04 06:02:14 ISO 8601 START TIME: to copy files that changed before or after this job started, use the parameter --include-before=2026-02-04T06:02:09Z or --include-after=2026-02-04T06:02:09Z
+2026/02/04 06:02:14 Any empty folders will not be processed, because source and/or destination doesn't have full folder support
+2026/02/04 06:02:15 ==> REQUEST/RESPONSE (Try=1/16.05582ms, OpTime=33.372417ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   DELETE https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db-journal?se=2026-02-04T06%3A12%3A09Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A01%3A09Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5fc402a-501e-0014-5c9b-95d210000000]
+
+2026/02/04 06:02:15 Job-Command sync /home/aivagam_user/server https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server?se=2026-02-04t06%3A12%3A09z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04t06%3A01%3A09z&sv=2025-05-05 --delete-destination=true --exclude-path node_modules 
+2026/02/04 06:02:15 Number of CPUs: 1
+2026/02/04 06:02:15 Max file buffer RAM 0.500 GB
+2026/02/04 06:02:15 Max concurrent network operations: 32 (Based on number of CPUs. Set AZCOPY_CONCURRENCY_VALUE environment variable to override)
+2026/02/04 06:02:15 Check CPU usage when dynamically tuning concurrency: true (Based on hard-coded default. Set AZCOPY_TUNE_TO_CPU environment variable to true or false override)
+2026/02/04 06:02:15 Max concurrent transfer initiation routines: 64 (Based on hard-coded default. Set AZCOPY_CONCURRENT_FILES environment variable to override)
+2026/02/04 06:02:15 Max enumeration routines: 16 (Based on hard-coded default. Set AZCOPY_CONCURRENT_SCAN environment variable to override)
+2026/02/04 06:02:15 Parallelize getting file properties (file.Stat): false (Based on AZCOPY_PARALLEL_STAT_FILES environment variable)
+2026/02/04 06:02:15 Max open files when downloading: 1048152 (auto-computed)
+2026/02/04 06:02:15 Final job part has been created
+2026/02/04 06:02:15 Final job part has been scheduled
+2026/02/04 06:02:15 INFO: [P#0-T#0] Starting transfer: Source "/home/aivagam_user/server/src/app.js" Destination "https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/src/app.js". Specified chunk size 8388608
+2026/02/04 06:02:15 INFO: [P#0-T#1] Starting transfer: Source "/home/aivagam_user/server/data/insightboard.db" Destination "https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db". Specified chunk size 8388608
+2026/02/04 06:02:15 ==> REQUEST/RESPONSE (Try=1/17.091639ms, OpTime=17.317379ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fsrc%2Fapp.js?se=2026-02-04T06%3A12%3A09Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A01%3A09Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5fc405a-501e-0014-039b-95d210000000]
+
+2026/02/04 06:02:15 ==> REQUEST/RESPONSE (Try=1/10.851558ms, OpTime=10.877807ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fsrc%2Fapp.js?se=2026-02-04T06%3A12%3A09Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A01%3A09Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5fc406f-501e-0014-189b-95d210000000]
+
+2026/02/04 06:02:15 INFO: [P#0-T#0] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/src/app.js
+2026/02/04 06:02:15 ==> REQUEST/RESPONSE (Try=1/77.946093ms, OpTime=84.13606ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db?se=2026-02-04T06%3A12%3A09Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A01%3A09Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5fc407f-501e-0014-279b-95d210000000]
+
+2026/02/04 06:02:15 ==> REQUEST/RESPONSE (Try=1/10.451383ms, OpTime=10.479465ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server%2Fdata%2Finsightboard.db?se=2026-02-04T06%3A12%3A09Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-04T06%3A01%3A09Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5fc40f4-501e-0014-0c9b-95d210000000]
+
+2026/02/04 06:02:15 INFO: [P#0-T#1] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/f0fa5597-913c-4735-9e45-0ac08d5c446c/server/data/insightboard.db
+2026/02/04 06:02:15 JobID=ba58d7b2-9830-ca49-61a4-013601802d52, Part#=0, TransfersDone=2 of 2
+2026/02/04 06:02:15 all parts of entire Job ba58d7b2-9830-ca49-61a4-013601802d52 successfully completed, cancelled or paused
+2026/02/04 06:02:15 is part of Job which 1 total number of parts done 
+2026/02/04 06:02:16 PERF: primary performance constraint is Unknown. States: X:  0, O:  0, M:  0, L:  0, R:  0, D:  0, W:  0, F:  0, B:  0, E:  0, T:  0, GRs: 32
+2026/02/04 06:02:16 100.0 %, 2 Done, 0 Failed, 0 Pending, 2 Total, 2-sec Throughput (Mb/s): 5.3831
+2026/02/04 06:02:16 
+
+Diagnostic stats:
+IOPS: 2
+End-to-end ms per request: 30
+Network Errors: 0.00%
+Server Busy: 0.00%
+
+Job ba58d7b2-9830-ca49-61a4-013601802d52 Summary
+Files Scanned at Source: 12039
+Files Scanned at Destination: 43
+Elapsed Time (Minutes): 0.0337
+Number of Copy Transfers for Files: 2
+Number of Copy Transfers for Folder Properties: 0 
+Total Number of Copy Transfers: 2
+Number of Copy Transfers Completed: 2
+Number of Copy Transfers Failed: 0
+Number of Deletions at Destination: 1
+Number of Symbolic Links Skipped: 0
+Number of Special Files Skipped: 0
+Number of Hardlinks Converted: 0
+Total Number of Bytes Transferred: 1361977
+Total Number of Bytes Enumerated: 1361977
+Final Job Status: Completed
+
+2026/02/04 06:02:16 Closing Log
